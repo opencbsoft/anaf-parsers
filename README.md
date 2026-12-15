@@ -1,6 +1,6 @@
 # ANAF Parsed Data
 
-Auto-generated on 2026-12-07 18:38 UTC
+Auto-generated on 2026-12-15 00:40 UTC
 
 ## Files
 - [`calendar/calendar_2025.json.zip`](https://raw.githubusercontent.com/opencbsoft/anaf-parsers/data/calendar/calendar_2025.json.zip) (4.0K)
